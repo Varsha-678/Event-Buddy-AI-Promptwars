@@ -1,0 +1,27 @@
+{
+  "halls": [
+    {"name": "Hall A", "description": "Main Keynotes and Grand Presentations"},
+    {"name": "Hall B", "description": "Workshops and Interactive Sessions"},
+    {"name": "Hall C", "description": "Startup Pitches and Demos"},
+    {"name": "Hall D", "description": "Networking and Sponsor Booths"}
+  ],
+  "sessions": [
+    {"title": "Future of AI in Everyday Life", "time": "10:00 AM - 11:00 AM", "hall": "Hall A", "tag": "AI"},
+    {"title": "Building Modern UI/UX", "time": "11:30 AM - 12:30 PM", "hall": "Hall B", "tag": "Design"},
+    {"title": "Zero to One: Startup Journey", "time": "1:00 PM - 2:00 PM", "hall": "Hall C", "tag": "Startup"},
+    {"title": "Advanced Machine Learning Models", "time": "2:30 PM - 3:30 PM", "hall": "Hall A", "tag": "AI"},
+    {"title": "Design Systems at Scale", "time": "4:00 PM - 5:00 PM", "hall": "Hall B", "tag": "Design"}
+  ],
+  "help_desk": {
+    "location": "Main Lobby, near the entrance",
+    "description": "Get help with registration, schedules, and general inquiries."
+  },
+  "food_zones": [
+    {"name": "Food Court East", "location": "Next to Hall B", "description": "Snacks, coffee, and quick bites"},
+    {"name": "Gourmet Lounge", "location": "Rooftop area", "description": "Full meals and premium beverages"}
+  ],
+  "washrooms": [
+    {"location": "Outside Hall A and B (Ground Floor)"},
+    {"location": "Near the Food Court East (First Floor)"}
+  ]
+}

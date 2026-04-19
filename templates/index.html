@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Buddy AI</title>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="hero-content">
+                <h1>Event Buddy <span class="highlight">AI</span></h1>
+                <p>Your intelligent guide to the Physical Event Experience.</p>
+            </div>
+            <div class="hero-bg-glow"></div>
+        </header>
+
+        <main>
+            <!-- Chat Assistant Section -->
+            <section class="chat-section">
+                <div class="chat-container">
+                    <div class="chat-history" id="chat-history" aria-live="polite">
+                        <div class="message bot-message">
+                            <div class="message-content">
+                                👋 Hi! I'm your Event Buddy. Ask me where to find halls, food, washrooms, or get a session recommendation!
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="loading-state" id="loading-state" style="display: none;">
+                        <div class="dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+
+                    <div class="quick-questions">
+                        <button class="quick-btn" onclick="sendQuickQuery('Where is Hall A?')">Where is Hall A?</button>
+                        <button class="quick-btn" onclick="sendQuickQuery('Where is the help desk?')">Help Desk?</button>
+                        <button class="quick-btn" onclick="sendQuickQuery('Recommend an AI session')">Recommend AI Session</button>
+                        <button class="quick-btn" onclick="sendQuickQuery('Where can I get food?')">Food options?</button>
+                    </div>
+
+                    <form class="chat-input-area" id="chat-form">
+                        <input type="text" id="chat-input" placeholder="Type your question..." required aria-label="Ask a question">
+                        <button type="submit" class="send-btn" aria-label="Send message">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Event Dashboard / Info Cards -->
+            <section class="dashboard-section">
+                <h2>Quick Overview</h2>
+                <div class="card-grid" id="dashboard-grid">
+                    <!-- Cards will be injected here via JS -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
